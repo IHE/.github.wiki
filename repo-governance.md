@@ -18,7 +18,8 @@ Once a publication has been published (on profiles.ihe.net) then IHE needs to tr
 
 Thus when a publication is published, the repository must be protected in the following way:
 1. the collaboration settings are updated: 
-  - the co-chair team is given Admin, the domain committee team is given Write access.
+  - the co-chair team is given Admin, 
+  - the domain committee team is given Write access.
 2. the branch protection will be set to 
   - Require pull requests before merging, 
   - with one approval, and 
