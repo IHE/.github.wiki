@@ -17,10 +17,14 @@ Prior to a formal publication, the repository will often be open to all of the c
 Once a publication has been published (on profiles.ihe.net) then IHE needs to track all changes. Any requested changes should have a github Issue explaining the problem being resolved. Requested changes must be done by a pull-request that is approved by a co-chair of the domain.
 
 Thus when a publication is published, the repository must be protected in the following way:
-1. the collaboration settings are updated: 
+
+## the collaboration settings are updated: 
+
   - the co-chair team is given Admin, 
   - the domain committee team is given Write access.
-2. the branch protection will be set to 
+
+## the branch protection will be set to 
+
   - Require pull requests before merging, 
   - with one approval, and 
   - conversations must have resolution
