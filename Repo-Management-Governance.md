@@ -15,7 +15,7 @@ Thus when a publication is published, the repository must be protected in the fo
 ## the collaboration settings are updated: 
 
   - the co-chair team is given Admin, 
-  - the domain committee team is given Write access.
+  - the domain committee team is given Triage access.
 
 ## the branch protection will be set to 
 
