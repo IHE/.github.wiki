@@ -10,12 +10,12 @@ Note that a repository can change over time.
 
 ## Checklist
 
-- [] Identified IHE Domain
-- [] Approved by a co-chair of that IHE Domain
-- [] Repository type selected
-  - [] committee repository -- not content to be a formal publication
-  - [] whitepaper/handbook/long-form-supplement 
-  - [] IG Publisher produced Implementation Guide
+[] Identified IHE Domain
+[] Approved by a co-chair of that IHE Domain
+[] Repository type selected
+  [] committee repository -- not content to be a formal publication.
+  [] whitepaper/handbook/long-form-supplement 
+  [] IG Publisher produced Implementation Guide
 
 ## Also
 
