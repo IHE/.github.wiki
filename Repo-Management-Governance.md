@@ -1,12 +1,6 @@
 # Initial Repo Creation
 
-The IHE owners are responsible for assuring that a repo is needed. They get requests from IHE co-chairs. There are three kinds of repo in use today:
-
-1. Committee business -- used for general committee business. Should not be used for publication authoring.
-1. Implementation Guide -- used for publications that are using the IG Publisher. These will be interfaced with the HL7 managed IG continuous integration build infrastructure. Formal publications do not use the CI build infrastructure.
-1. Basic Publication -- used for html publications that are not using the IG publisher. Usually using markdown.
-
-There are other repositories for various functions.
+See the [New Repo Governance](https://github.com/IHE/.github/wiki/New-Repo-Governance)
 
 # Pre-Publication
 
